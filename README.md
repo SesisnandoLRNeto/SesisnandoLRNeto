@@ -52,4 +52,4 @@ Senior **Full-Stack Software Engineer** focused on building **scalable, maintain
   </a>
 </div>
 
-![Snake animation](https://github.com/SesisnandoLRNeto/SesisnandoLRNeto/blob/output/github-contribution-grid-snake.svg)
+![Snake animation](https://raw.githubusercontent.com/SesisnandoLRNeto/SesisnandoLRNeto/output/github-contribution-grid-snake.svg)
