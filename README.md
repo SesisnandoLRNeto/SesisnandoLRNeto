@@ -30,19 +30,11 @@ Senior **Full-Stack Software Engineer** focused on building **scalable, maintain
 
 ### GitHub Stats
 
-<table>
-  <tr>
-    <td align="center">
-      <img height="160" src="https://github-readme-stats.vercel.app/api?username=SesisnandoLRNeto&show_icons=true&theme=dark&hide_border=true"/>
-    </td>
-        <td align="center">
-      <img height="160" src="https://nirzak-streak-stats.vercel.app/?user=SesisnandoLRNeto&theme=dark&hide_border=true"/>
-    </td>
-    <td align="center">
-      <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SesisnandoLRNeto&layout=compact&theme=dark&hide_border=true"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img height="150" src="https://raw.githubusercontent.com/SesisnandoLRNeto/SesisnandoLRNeto/output/stats.svg" alt="GitHub stats"/>
+  <img height="150" src="https://raw.githubusercontent.com/SesisnandoLRNeto/SesisnandoLRNeto/output/streak.svg" alt="Contribution streak"/>
+  <img height="150" src="https://raw.githubusercontent.com/SesisnandoLRNeto/SesisnandoLRNeto/output/langs.svg" alt="Top languages"/>
+</p>
 
   
 

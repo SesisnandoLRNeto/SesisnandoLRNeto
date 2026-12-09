@@ -2,14 +2,26 @@ name: Generate Datas
 
 on:
   schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
 
 jobs:
   build:
     name: Jobs to update datas
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v4
+
+      # Stats cards (built here, the public stats services are often down)
+      - name: Stats cards
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api graphql -F login=SesisnandoLRNeto -f query="$(cat scripts/query.graphql)" \
+            | python3 scripts/stats.py dist
+
       # Snake Animation
       - uses: Platane/snk@master
         id: snake-gif
